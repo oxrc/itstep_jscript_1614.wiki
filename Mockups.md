@@ -8,3 +8,6 @@ Here you can find the original mockups as written down on the board. They will g
 
 ## User view page
 ![User view page](https://i.imgur.com/gF603Il.jpg)
+
+## User edit page
+![User edit page](https://i.imgur.com/nPYNALV.jpg)
