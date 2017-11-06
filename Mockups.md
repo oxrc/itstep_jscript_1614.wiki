@@ -5,3 +5,6 @@ Here you can find the original mockups as written down on the board. They will g
 
 ## Main page with filters
 ![Main page with filters](https://i.imgur.com/YiJSWPr.jpg)
+
+## User view page
+![User view page](https://i.imgur.com/gF603Il.jpg)
