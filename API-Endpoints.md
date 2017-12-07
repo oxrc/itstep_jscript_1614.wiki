@@ -8,9 +8,7 @@
 
 1.  'user/new-user'- create new user
 
-1.  'user/edit?id=value1& firstName=value2&lastName=value3&age=value4&phone=value5'
-
-1.               - update user with id, firstName, lastName, age, phone
+1.  'user/edit?id=value1& firstName=value2&lastName=value3&age=value4&phone=value5' - update user with id, firstName, lastName, age, phone
 
 1.  'user/delete?id='- delete user
 
