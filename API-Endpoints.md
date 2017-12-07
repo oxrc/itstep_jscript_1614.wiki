@@ -14,5 +14,7 @@
 
 1.  '/interest/new-Interest' - create new interest
 
+1.  '/interest/edit?id=value1&description=value2' - create new interest
+
 
 
