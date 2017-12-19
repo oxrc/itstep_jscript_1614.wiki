@@ -1,21 +1,21 @@
 # User endpoints
 
-1.  URL QUERY: '/user/new'
-    GIVEN RESULT: form for creating new user
+1.  URL QUERY: '/user/new'    
+    GIVEN RESULT: form for creating new user    
 
-2.  URL QUERY: '/user/list?page=<page value>'
-    GIVEN RESULT: list of users by the page (ERROR: if no page found we print error)
+2.  URL QUERY: '/user/list?page=<page value>'    
+    GIVEN RESULT: list of users by the page (ERROR: if no page found we print error)    
 
-3.  URL QUERY: '/user/view?id=<id value>'
-    GIVEN RESULT: single user according to his id (ERROR: if no user with current id found we print error)
+3.  URL QUERY: '/user/view?id=<id value>'    
+    GIVEN RESULT: single user according to his id (ERROR: if no user with current id found we print error)    
     EXAMPLE: '/user/view?id=15' -> First Name: Tim; Second Name: Pavlov; Age: 17; Phone: 079115242
 
-4.  URL QUERY: '/user/search?name=<name value>'
-    GIVEN RESULT: search user by his name (ERROR: if no user with current name found)
+4.  URL QUERY: '/user/search?name=<name value>'    
+    GIVEN RESULT: search user by his name (ERROR: if no user with current name found)    
     EXAMPLE: '/user/search?name=Tim' -> Tim Pavlov, Tim Shustov, Tim Cook
 
-5.  URL QUERY: '/user/edit?id=<id>&firstName=<firstName>&lastName=<lastName>&age=<age>&phone=<phone>' 
-    GIVEN RESULT: update user according to his id, firstName, lastName, age, phone (ERROR: if no user found we print error)
+5.  URL QUERY: '/user/edit?id=<id>&firstName=<firstName>&lastName=<lastName>&age=<age>&phone=<phone>'     
+    GIVEN RESULT: update user according to his id, firstName, lastName, age, phone (ERROR: if no user found we print error)    
     EXAMPLE: '/user/edit?id=15&firstName=Tim&secondName=Jigalov&age=17&phone=068380569' -> User data edited
 
 6.  URL QUERY: '/user/delete?id=<id>'
@@ -27,7 +27,7 @@
 1.  URL QUERY: '/interest/new'
     GIVEN RESULT: returns menu for creating new interest
 
-2.  URL QUERY: '/interest/view?id='
+2.  URL QUERY: '/interest/view?id=<id>'
     GIVEN RESULT: single interest with id (ERROR: if no interest found we print error)
     EXAMPLE '/interest/view?id=15' -> Плавание
 
