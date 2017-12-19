@@ -18,9 +18,9 @@
     GIVEN RESULT: update user according to his id, firstName, lastName, age, phone (ERROR: if no user found we print error)    
     EXAMPLE: '/user/edit?id=15&firstName=Tim&secondName=Jigalov&age=17&phone=068380569' -> User data edited
 
-6.  URL QUERY: '/user/delete?id=<id>'
-    GIVEN RESULT: delete user (ERROR: if no user found we print error)
-    EXAMPLE: '/user/delete?id=15' -> User Tim Pavlov, 17 years-old deleted
+6.  URL QUERY: '/user/delete?id=<id>'    
+    GIVEN RESULT: delete user (ERROR: if no user found we print error)    
+    EXAMPLE: '/user/delete?id=15' -> User Tim Pavlov, 17 years-old deleted    
 
 # Interest endpoints
 
