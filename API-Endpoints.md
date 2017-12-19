@@ -1,27 +1,45 @@
 # User endpoints
 
-1.  '/user/new'- create new user
+1.  URL QUERY: '/user/new'
+    GIVEN RESULT: form for creating new user
 
-1.  '/user/list?page='- list of users by the page
+2.  URL QUERY: '/user/list?page=<page value>'
+    GIVEN RESULT: list of users by the page (ERROR: if no page found we print error)
 
-1.  '/user/list?id='- single user according to his id
+3.  URL QUERY: '/user/view?id=<id value>'
+    GIVEN RESULT: single user according to his id (ERROR: if no user with current id found we print error)
+    EXAMPLE: '/user/view?id=15' -> First Name: Tim; Second Name: Pavlov; Age: 17; Phone: 079115242
 
-1.  '/user/search?name='- search user by his name
+4.  URL QUERY: '/user/search?name=<name value>'
+    GIVEN RESULT: search user by his name (ERROR: if no user with current name found)
+    EXAMPLE: '/user/search?name=Tim' -> Tim Pavlov, Tim Shustov, Tim Cook
 
-1.  '/user/edit?id=value1&firstName=value2&lastName=value3&age=value4&phone=value5' 
-    - update user according to his id, his  firstName, his lastName, his  age, his  phone
+5.  URL QUERY: '/user/edit?id=<id>&firstName=<firstName>&lastName=<lastName>&age=<age>&phone=<phone>' 
+    GIVEN RESULT: update user according to his id, firstName, lastName, age, phone (ERROR: if no user found we print error)
+    EXAMPLE: '/user/edit?id=15&firstName=Tim&secondName=Jigalov&age=17&phone=068380569' -> User data edited
 
-1.  '/user/delete?id='- delete user
+6.  URL QUERY: '/user/delete?id=<id>'
+    GIVEN RESULT: delete user (ERROR: if no user found we print error)
+    EXAMPLE: '/user/delete?id=15' -> User Tim Pavlov, 17 years-old deleted
 
 # Interest endpoints
 
-1.  '/interest/new' - create new interest
+1.  URL QUERY: '/interest/new'
+    GIVEN RESULT: returns menu for creating new interest
 
-1.  '/interest?id='- single interest with id
+2.  URL QUERY: '/interest/view?id='
+    GIVEN RESULT: single interest with id (ERROR: if no interest found we print error)
+    EXAMPLE '/interest/view?id=15' -> Плавание
 
-1.  '/interest/autocomplete?input=somestring'-description searching interest by substring
+3.  URL QUERY: '/interest/search?q=<query value>'
+    GIVEN RESULT: description searching interest by substring(ERROR: if no interest found we print error)
+    EXAMPLE: 'interest/search?q=а' -> Плавание, Аэробика и т.д.
 
-1.  '/interest/edit?id=value1&description=value2' - update new interest
+4.  URL QUERY: '/interest/edit?id=<id>&description=<description>'
+    GIVEN RESULT: update new interest (ERROR: if no interest found we print error)
+    EXAMPLE: '/interest/edit?id=15description=Танцы' -> Interest edited
 
-1.  '/interest/delete?id='- delete interest with id
+5.  URL QUERY: '/interest/delete?id=<id>'
+    GIVEN RESULT: delete interest with id (ERROR: if no interest found we print error)
+    EXAMPLE: '/interest/delete?id=15' -> Interest deleted
 
