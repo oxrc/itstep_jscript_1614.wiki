@@ -24,22 +24,22 @@
 
 # Interest endpoints
 
-1.  URL QUERY: '/interest/new'
-    GIVEN RESULT: returns menu for creating new interest
+1.  URL QUERY: '/interest/new'    
+    GIVEN RESULT: returns menu for creating new interest    
 
-2.  URL QUERY: '/interest/view?id=<id>'
-    GIVEN RESULT: single interest with id (ERROR: if no interest found we print error)
-    EXAMPLE '/interest/view?id=15' -> Плавание
+2.  URL QUERY: '/interest/view?id=<id>'    
+    GIVEN RESULT: single interest with id (ERROR: if no interest found we print error)    
+    EXAMPLE '/interest/view?id=15' -> Плавание    
 
-3.  URL QUERY: '/interest/search?q=<query value>'
-    GIVEN RESULT: description searching interest by substring(ERROR: if no interest found we print error)
-    EXAMPLE: 'interest/search?q=а' -> Плавание, Аэробика и т.д.
+3.  URL QUERY: '/interest/search?q=<query value>'    
+    GIVEN RESULT: description searching interest by substring(ERROR: if no interest found we print error)    
+    EXAMPLE: 'interest/search?q=а' -> Плавание, Аэробика и т.д.    
 
-4.  URL QUERY: '/interest/edit?id=<id>&description=<description>'
-    GIVEN RESULT: update new interest (ERROR: if no interest found we print error)
-    EXAMPLE: '/interest/edit?id=15description=Танцы' -> Interest edited
+4.  URL QUERY: '/interest/edit?id=<id>&description=<description>'    
+    GIVEN RESULT: update new interest (ERROR: if no interest found we print error)    
+    EXAMPLE: '/interest/edit?id=15description=Танцы' -> Interest edited    
 
-5.  URL QUERY: '/interest/delete?id=<id>'
-    GIVEN RESULT: delete interest with id (ERROR: if no interest found we print error)
-    EXAMPLE: '/interest/delete?id=15' -> Interest deleted
+5.  URL QUERY: '/interest/delete?id=<id>'    
+    GIVEN RESULT: delete interest with id (ERROR: if no interest found we print error)    
+    EXAMPLE: '/interest/delete?id=15' -> Interest deleted    
 
